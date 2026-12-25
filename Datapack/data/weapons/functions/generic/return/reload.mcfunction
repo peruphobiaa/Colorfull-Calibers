@@ -1,0 +1,2 @@
+execute if score @s[scores={fwg.magsize=1..}] fwg.magsize < @s fwg.magtarget run function weapons:generic/return/r_values/norm
+execute if score @s fwg.magsize matches 0 run function weapons:generic/return/r_values/empty

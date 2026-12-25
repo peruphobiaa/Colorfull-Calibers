@@ -1,0 +1,97 @@
+{
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "fw:guns/06/r8",
+		"particle": "fw:player/steve"
+	},
+	"elements": [
+		{
+			"from": [7.10855, 7.08999, 6.41543],
+			"to": [8.89145, 8.87289, 8.19833],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.76375, 7.92894, 7.25438]},
+			"faces": {
+				"north": {"uv": [0.75, 2.75, 1.1875, 3.1875], "texture": "#0"},
+				"east": {"uv": [2.75, 2.5, 3.1875, 2.9375], "texture": "#0"},
+				"south": {"uv": [0, 3, 0.4375, 3.4375], "texture": "#0"},
+				"west": {"uv": [3.25, 0, 3.6875, 0.4375], "texture": "#0"},
+				"up": {"uv": [3.6875, 1.1875, 3.25, 0.75], "texture": "#0"},
+				"down": {"uv": [3.6875, 1.5, 3.25, 1.9375], "texture": "#0"}
+			}
+		},
+		{
+			"from": [8.05201, 8.34099, 7.33643],
+			"to": [8.43541, 8.72439, 8.64983],
+			"rotation": {"angle": 45, "axis": "z", "origin": [8.74246, 7.98144, 9.45938]},
+			"faces": {
+				"north": {"uv": [0.5, 7.25, 0.6875, 7.4375], "texture": "#0"},
+				"east": {"uv": [9, 7.25, 9.0625, 7.4375], "texture": "#0"},
+				"south": {"uv": [7.25, 0.5, 7.4375, 0.6875], "texture": "#0"},
+				"west": {"uv": [7.5, 9, 7.5625, 9.1875], "texture": "#0"},
+				"up": {"uv": [9.1875, 7.8125, 9, 7.75], "texture": "#0"},
+				"down": {"uv": [8.1875, 9, 8, 9.0625], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7.85101, 8.13999, 8.63543],
+			"to": [8.63641, 8.92539, 8.75082],
+			"rotation": {"angle": 45, "axis": "z", "origin": [8.74246, 7.98144, 9.45938]},
+			"faces": {
+				"north": {"uv": [0.5, 7.25, 0.6875, 7.4375], "texture": "#0"},
+				"east": {"uv": [9, 7.25, 9.0625, 7.4375], "texture": "#0"},
+				"south": {"uv": [7.25, 0.5, 7.4375, 0.6875], "texture": "#0"},
+				"west": {"uv": [7.5, 9, 7.5625, 9.1875], "texture": "#0"},
+				"up": {"uv": [9.1875, 7.8125, 9, 7.75], "texture": "#0"},
+				"down": {"uv": [8.1875, 9, 8, 9.0625], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0.25, 0.25, 1]
+		},
+		"thirdperson_lefthand": {
+			"translation": [0.25, 0.25, 1]
+		},
+		"firstperson_righthand": {
+			"rotation": [10.5, 0, 31.5],
+			"translation": [-4.75, 5, 5]
+		},
+		"firstperson_lefthand": {
+			"rotation": [10.5, 0, 31.5],
+			"translation": [-4.75, 5, 5]
+		},
+		"ground": {
+			"translation": [0, -2.5, 0]
+		},
+		"gui": {
+			"rotation": [22, -144, 6.5],
+			"translation": [1, 4, 0.75],
+			"scale": [1.29, 1.29, 1.29]
+		},
+		"head": {
+			"rotation": [-64, 0, 0],
+			"translation": [-7, -26.25, -5.5],
+			"scale": [0, 0, 0]
+		},
+		"fixed": {
+			"rotation": [90, 54.75, -90],
+			"translation": [2.5, 3.75, 0.75]
+		}
+	},
+	"groups": [
+		{
+			"name": "Cylinder",
+			"origin": [8, 10.38543, 6.51043],
+			"color": 0,
+			"children": [
+				0,
+				{
+					"name": "group",
+					"origin": [8.74246, 7.98144, 9.45938],
+					"color": 0,
+					"children": [1, 2]
+				}
+			]
+		}
+	]
+}

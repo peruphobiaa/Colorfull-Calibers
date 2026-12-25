@@ -1,0 +1,5 @@
+tellraw @s [{"text":"\n"},{"selector":"@s","bold":true,"color":"#fa0099"},{"text":", welcome to ","bold":false,"color":"#ffffff"},{"text":"C","color":"#FF0000","underlined":true},{"text":"O","color":"#FF00A9","underlined":true},{"text":"L","color":"#EE00FF","underlined":true},{"text":"O","color":"#4b4be2","underlined":true},{"text":"U","color":"#00E5FF","underlined":true},{"text":"R","color":"#00FF00","underlined":true},{"text":"F","color":"#BCFF00","underlined":true},{"text":"U","color":"#FFDC00","underlined":true},{"text":"L","color":"#FF6D00","underlined":true},{"text":" CALIBERS","color":"#ded6d6","underlined":true}]
+
+tellraw @s [{"text":"\n["},{"text":"SETTINGS","color":"gold","clickEvent":{"action":"run_command","value":"/trigger ccsettings"}},{"text":"]\n"},{"text":"["},{"text":"CONTROLS","color":"gold","clickEvent":{"action":"run_command","value":"/trigger ccguide"}},{"text":"]\n["},{"text":"CHECK PERMS","color":"red","clickEvent":{"action":"run_command","value":"/execute as @s run function players:triggers/sufficient"}},{"text":"]"}]
+
+execute if score @s cc_rank matches 1.. run trigger ccw_menu

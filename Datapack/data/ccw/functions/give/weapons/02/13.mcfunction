@@ -1,0 +1,2 @@
+# BFG 50
+give @s minecraft:diamond_horse_armor{display:{Name:'{"text":"Chérie","color":"#ad30ff","italic":true}'},HideFlags:2,AttributeModifiers:[{AttributeName:"generic.attack_speed",Name:"generic.attack_speed",Amount:-1000000,Operation:0,UUID:[I;-1417381899,1727811281,-1240735370,-600567007]}],CustomModelData:4000,weapon:1b,selected:0b,mag:1,stats:{ammo:[1,10,50], damage:[300,200,50], fire:[0,0,0,46,0,1000], draw:[45,45], reload:[90, 110], reload_ads:[120, 120], ads:[15], preview:[4000], id:13}}

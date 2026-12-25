@@ -1,0 +1,1 @@
+item modify entity @s weapon.mainhand cca:guns/13/draw/norm

@@ -1,0 +1,10 @@
+function ccw:give/ammo/45acp
+function ccw:give/ammo/9x39mm
+function ccw:give/ammo/57x28mm
+function ccw:give/ammo/762x51mm
+function ccw:give/ammo/12g
+function ccw:give/ammo/357m
+function ccw:give/ammo/85mm
+function ccw:give/ammo/40mm
+function ccw:give/ammo/473x33mm
+function ccw:give/ammo/50bmg

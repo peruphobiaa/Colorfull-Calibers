@@ -1,0 +1,26 @@
+[
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Light Ammo Blueprint (.45 ACP)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:2,item:1,ammo:45}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{item:2}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Light Ammo Blueprint (.45 ACP)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:2,item:1,ammo:45}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{item:0}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Light Ammo Blueprint (5.7x28mm)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:2,item:2,ammo:5728}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{item:1}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Light Ammo Blueprint (.45 ACP)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:2,item:1,ammo:45}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{item:2}}}}"}}]
+  }
+]

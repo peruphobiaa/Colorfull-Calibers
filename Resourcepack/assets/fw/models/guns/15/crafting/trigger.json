@@ -1,0 +1,76 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"1": "fw:guns/15/deagle"
+	},
+	"elements": [
+		{
+			"from": [7.59375, 2.96651, 7.99464],
+			"to": [8.40625, 3.71651, 8.11964],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.0625, 3.02901, 8.05714]},
+			"faces": {
+				"north": {"uv": [8.6875, 3, 8.5, 3.125], "texture": "#1"},
+				"east": {"uv": [11.5625, 1, 11.5, 1.125], "texture": "#1"},
+				"south": {"uv": [2.1875, 8.5, 2, 8.625], "texture": "#1"},
+				"west": {"uv": [1.5625, 11.5, 1.5, 11.625], "texture": "#1"},
+				"up": {"uv": [11.1875, 5, 11, 5.0625], "texture": "#1"},
+				"down": {"uv": [11.1875, 5.5625, 11, 5.5], "texture": "#1"}
+			}
+		},
+		{
+			"from": [7.59375, 2.69062, 7.88036],
+			"to": [8.40625, 3.06562, 8.00536],
+			"rotation": {"angle": 45, "axis": "x", "origin": [8.0625, 2.87812, 7.94286]},
+			"faces": {
+				"north": {"uv": [11.1875, 6.5, 11, 6.5625], "texture": "#1"},
+				"east": {"uv": [4.0625, 12, 4, 12.0625], "texture": "#1"},
+				"south": {"uv": [11.1875, 6, 11, 6.0625], "texture": "#1"},
+				"west": {"uv": [4.5625, 12, 4.5, 12.0625], "texture": "#1"},
+				"up": {"uv": [11.1875, 7, 11, 7.0625], "texture": "#1"},
+				"down": {"uv": [7.6875, 11.0625, 7.5, 11], "texture": "#1"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 5, 0.5]
+		},
+		"thirdperson_lefthand": {
+			"translation": [0, 5, 0.5]
+		},
+		"firstperson_righthand": {
+			"translation": [0, 7.25, 0.5]
+		},
+		"firstperson_lefthand": {
+			"translation": [0, 7.25, 0.5]
+		},
+		"ground": {
+			"translation": [0, 4, 0]
+		},
+		"gui": {
+			"rotation": [26, -141, 1],
+			"translation": [0.25, 17.75, 0],
+			"scale": [4, 4, 4]
+		},
+		"head": {
+			"rotation": [-85.25, 0, 0],
+			"translation": [-7, -23.75, -0.5],
+			"scale": [0.51, 0.51, 0.51]
+		},
+		"fixed": {
+			"rotation": [91, 44, -86],
+			"translation": [4.5, 5.5, 1.25],
+			"scale": [1.26, 1.26, 1.26]
+		}
+	},
+	"groups": [
+		{
+			"name": "Trigger",
+			"origin": [8.05, 3.194, 7.00367],
+			"color": 0,
+			"children": [0, 1]
+		}
+	]
+}

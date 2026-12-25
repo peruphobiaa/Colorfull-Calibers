@@ -1,0 +1,34 @@
+{
+    "parent": "item/handheld_rod",
+    "textures": {
+        "layer0": "item/warped_fungus_on_a_stick"
+    },
+    "overrides": [
+        {"predicate": {"custom_model_data": 1001},"model": "fw:guns/01/norm/idle/preview"},
+        {"predicate": {"custom_model_data": 2001},"model": "fw:guns/02/norm/idle/preview"},
+        {"predicate": {"custom_model_data": 3001},"model": "fw:guns/03/norm/idle/preview"},
+        {"predicate": {"custom_model_data": 4001},"model": "fw:guns/04/norm/idle/preview"},
+        {"predicate": {"custom_model_data": 5001},"model": "fw:guns/05/idle/preview"},
+        {"predicate": {"custom_model_data": 6001},"model": "fw:guns/06/idle/preview"},
+        {"predicate": {"custom_model_data": 7001},"model": "fw:guns/07/idle/preview"},
+        {"predicate": {"custom_model_data": 8001},"model": "fw:guns/08/idle/preview"},
+        {"predicate": {"custom_model_data": 9001},"model": "fw:guns/09/norm/idle/preview"},
+
+        {"predicate": {"custom_model_data": 10001},"model": "fw:guns/10/norm/idle/preview"},
+        {"predicate": {"custom_model_data": 11001},"model": "fw:guns/11/norm/idle/preview"},
+        {"predicate": {"custom_model_data": 12001},"model": "fw:guns/12/norm/idle/preview"},
+        {"predicate": {"custom_model_data": 13001},"model": "fw:guns/13/norm/idle/preview"},
+        {"predicate": {"custom_model_data": 14001},"model": "fw:guns/14/norm/idle/preview"},
+        {"predicate": {"custom_model_data": 15001},"model": "fw:guns/15/norm/idle/preview"},
+        { "predicate": {"custom_model_data": 16001}, "model": "fw:guns/16/idle/preview"},
+        
+        {"predicate": {"custom_model_data": 17001},"model": "fw:guns/17/idle/preview"},
+		{"predicate": {"custom_model_data": 18001},"model": "fw:guns/18/norm/idle/preview"},
+
+		{"predicate": {"custom_model_data": 19001},"model": "fw:guns/19/idle/preview"},
+        {"predicate": {"custom_model_data": 20001},"model": "fw:guns/20/norm/idle/preview"},
+        {"predicate": {"custom_model_data": 21001},"model": "fw:guns/21/norm/idle/preview"},
+		{"predicate": {"custom_model_data": 22001},"model": "fw:guns/22/norm/idle/preview"},
+        {"predicate": {"custom_model_data": 23001},"model": "fw:guns/23/idle/preview"}
+    ]
+}

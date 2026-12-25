@@ -1,0 +1,1 @@
+give @p paper{display:{Name:'{"text":"Blueprint W-07 (Doctor\'s Repellant)","color":"#1F87FF","italic":false}'},CustomModelData:1107,blueprint:1b,stats:{type:1,item:7}} 1

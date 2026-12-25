@@ -1,0 +1,21 @@
+[
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Explosives Blueprint (85mm PG-7 Rocket)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:5,item:1,ammo:85}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{item:0}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Explosives Blueprint (85mm PG-7 Rocket)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:5,item:1,ammo:85}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{item:2}}}}"}}]
+  },
+
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Explosives Blueprint (40mm VOG-25 Grenade)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:5,item:2,ammo:40}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{item:1}}}}"}}]
+  }
+]

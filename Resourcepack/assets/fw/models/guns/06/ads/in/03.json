@@ -1,0 +1,73 @@
+{
+   "credit": "Made with Blockbench",
+   "parent": "fw:guns/06/idle/starting",
+   "ambientocclusion": false,
+   "display": {
+      "thirdperson_righthand": {
+         "scale": [
+            0,
+            0,
+            0
+         ]
+      },
+      "thirdperson_lefthand": {
+         "scale": [
+            0,
+            0,
+            0
+         ]
+      },
+      "firstperson_righthand": {
+         "rotation": [
+            0.5,
+            0.0,
+            2.125
+         ],
+         "translation": [
+            -8.495000000000001,
+            18.435,
+            4.2875
+         ],
+         "scale": [
+            0.75,
+            0.75,
+            0.75
+         ]
+      },
+      "firstperson_lefthand": {
+         "scale": [
+            0,
+            0,
+            0
+         ]
+      },
+      "ground": {
+         "scale": [
+            0,
+            0,
+            0
+         ]
+      },
+      "gui": {
+         "scale": [
+            0,
+            0,
+            0
+         ]
+      },
+      "head": {
+         "scale": [
+            0,
+            0,
+            0
+         ]
+      },
+      "fixed": {
+         "scale": [
+            0,
+            0,
+            0
+         ]
+      }
+   }
+}

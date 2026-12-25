@@ -1,0 +1,5 @@
+{
+  "condition": "minecraft:all_of","terms": [{"condition": "minecraft:entity_properties","entity": "this","predicate": {
+        "flags": {"is_sneaking": true}}},{"condition": "minecraft:entity_scores","entity": "this",
+      "scores": {"fwg.reload": 0, "fwg.draw": 0}}]
+}

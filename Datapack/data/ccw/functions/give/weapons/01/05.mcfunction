@@ -1,0 +1,2 @@
+# Supernova
+give @s minecraft:diamond_horse_armor{display:{Name:'{"text":"Cosmic Girl","color":"#4A4C8B","italic":false}'},HideFlags:2,AttributeModifiers:[{AttributeName:"generic.attack_speed",Name:"generic.attack_speed",Amount:-1000000,Operation:0,UUID:[I;-1417381899,1727811281,-1240735370,-600567007]}],CustomModelData:2000,shotgun:1,weapon:1b,selected:0b,looped:1,mag:4,stats:{ammo:[4,32,12], damage:[14,8,3], fire:[0,0,0,29,10,450], draw:[22,22], reload:[19, 19, 13, 49], reload_ads:[30, 19, 13, 60], ads:[12], preview:[2000], id:5}}

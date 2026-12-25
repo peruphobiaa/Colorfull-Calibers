@@ -1,0 +1,2 @@
+# G11
+give @s minecraft:iron_horse_armor{display:{Name:'{"text":"Poison","color":"#09ab2c","italic":false}'},HideFlags:2,AttributeModifiers:[{AttributeName:"generic.attack_speed",Name:"generic.attack_speed",Amount:-1000000,Operation:0,UUID:[I;-1417381899,1727811281,-1240735370,-600567007]}],CustomModelData:3000,weapon:1b,selected:0b,mag:45,stats:{ammo:[45,300,47333], damage:[7,6,3], fire:[5,3,1,7,0,450], draw:[23,23], reload:[80, 90], reload_ads:[89, 99], ads:[9], preview:[3000], id:11}}

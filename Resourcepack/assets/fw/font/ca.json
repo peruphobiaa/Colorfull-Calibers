@@ -1,0 +1,8 @@
+{
+    "providers": [
+        {"type": "bitmap","file": "fw:icons/crafting/ammo/light.png","ascent": 35,"height": 50,"chars":["1"]},
+        {"type": "bitmap","file": "fw:icons/crafting/ammo/medium.png","ascent": 35,"height": 50,"chars":["2"]},
+        {"type": "bitmap","file": "fw:icons/crafting/ammo/heavy.png","ascent": 35,"height": 50,"chars":["3"]},
+        {"type": "bitmap","file": "fw:icons/crafting/ammo/explosive.png","ascent": 35,"height": 50,"chars":["4"]}
+    ]
+}

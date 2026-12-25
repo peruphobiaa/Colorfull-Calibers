@@ -1,0 +1,85 @@
+{
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"texture_size": [4, 4],
+	"textures": {
+		"0": "fw:guns/01/smart_pistol",
+		"particle": "fw:player/steve"
+	},
+	"elements": [
+		{
+			"from": [7.69312, 0.18674, 7.77771],
+			"to": [8.30688, 5.56676, 9.00648],
+			"rotation": {"angle": -22.5, "axis": "x", "origin": [8, 0.755, 8.20759]},
+			"faces": {
+				"north": {"uv": [3.75, 6.5, 4, 8.75], "texture": "#0"},
+				"east": {"uv": [3, 1.5, 3.5, 3.75], "texture": "#0"},
+				"south": {"uv": [4.25, 6.5, 4.5, 8.75], "texture": "#0"},
+				"west": {"uv": [0, 3.5, 0.5, 5.75], "texture": "#0"},
+				"up": {"uv": [8.75, 9, 8.5, 8.5], "texture": "#0"},
+				"down": {"uv": [9.25, 0, 9, 0.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7.60087, 0.03469, 7.51202],
+			"to": [8.39913, 0.49471, 9.35579],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0.3877, 8.52615]},
+			"faces": {
+				"north": {"uv": [3.75, 9, 4.125, 9.25], "texture": "#0"},
+				"east": {"uv": [8.25, 2.5, 9, 2.75], "texture": "#0"},
+				"south": {"uv": [9, 4.5, 9.375, 4.75], "texture": "#0"},
+				"west": {"uv": [8.25, 3, 9, 3.25], "texture": "#0"},
+				"up": {"uv": [7.375, 7.5, 7, 6.75], "texture": "#0"},
+				"down": {"uv": [5.875, 7.5, 5.5, 8.25], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0.25, 7, -0.25]
+		},
+		"thirdperson_lefthand": {
+			"translation": [0.25, 7, -0.25]
+		},
+		"firstperson_righthand": {
+			"rotation": [-2.41, 1.64, 4.26],
+			"translation": [-3.75, 9.75, 2.5]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-2.41, 1.64, 4.26],
+			"translation": [-3.75, 9.75, 2.5]
+		},
+		"ground": {
+			"translation": [0, 4.25, 0]
+		},
+		"gui": {
+			"rotation": [16, -144, 7],
+			"translation": [0.25, 7.5, 0.75],
+			"scale": [1.49, 1.49, 1.49]
+		},
+		"head": {
+			"rotation": [-64, 0, 0],
+			"translation": [-7, -29, -6.75],
+			"scale": [0, 0, 0]
+		},
+		"fixed": {
+			"rotation": [90, 96, -90],
+			"translation": [0, 4.75, 0.75]
+		}
+	},
+	"groups": [
+		{
+			"name": "Pistol",
+			"origin": [8, 8, 0.22601],
+			"color": 0,
+			"children": [
+				{
+					"name": "Magazine",
+					"origin": [8, 8, 0.22601],
+					"color": 0,
+					"children": [0, 1]
+				}
+			]
+		}
+	]
+}

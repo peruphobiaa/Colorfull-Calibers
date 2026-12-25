@@ -1,0 +1,15 @@
+{
+    "replace": false,
+    "values": [
+    "minecraft:#crops",
+    "minecraft:#signs",
+    "minecraft:#flowers",
+    "minecraft:#corals",
+    "minecraft:#fire",
+    "minecraft:air",
+    "minecraft:grass",
+    "minecraft:tall_grass",
+    "minecraft:fern",
+    "minecraft:dead_bush"
+    ]
+}

@@ -1,0 +1,2 @@
+# M24
+give @s minecraft:diamond_horse_armor{display:{Name:'{"text":"Zeus\' Lightning Bolt","color":"#26C931","italic":false}'},HideFlags:2,AttributeModifiers:[{AttributeName:"generic.attack_speed",Name:"generic.attack_speed",Amount:-1000000,Operation:0,UUID:[I;-1417381899,1727811281,-1240735370,-600567007]}],CustomModelData:1000,weapon:1b,selected:0b,looped:1,mag:5,stats:{ammo:[5,25,76251], damage:[25,14,8], fire:[0,0,0,37,8,800], draw:[25,25], reload:[18, 16, 24, 16], reload_ads:[30, 16, 24, 16], ads:[14], preview:[1000], id:4}}

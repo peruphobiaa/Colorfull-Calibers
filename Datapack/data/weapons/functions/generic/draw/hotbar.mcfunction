@@ -1,0 +1,9 @@
+execute if score @s fw.hotbar matches 0 run item modify entity @s hotbar.0 weapons:selected/apply
+execute if score @s fw.hotbar matches 1 run item modify entity @s hotbar.1 weapons:selected/apply
+execute if score @s fw.hotbar matches 2 run item modify entity @s hotbar.2 weapons:selected/apply
+execute if score @s fw.hotbar matches 3 run item modify entity @s hotbar.3 weapons:selected/apply
+execute if score @s fw.hotbar matches 4 run item modify entity @s hotbar.4 weapons:selected/apply
+execute if score @s fw.hotbar matches 5 run item modify entity @s hotbar.5 weapons:selected/apply
+execute if score @s fw.hotbar matches 6 run item modify entity @s hotbar.6 weapons:selected/apply
+execute if score @s fw.hotbar matches 7 run item modify entity @s hotbar.7 weapons:selected/apply
+execute if score @s fw.hotbar matches 8 run item modify entity @s hotbar.8 weapons:selected/apply

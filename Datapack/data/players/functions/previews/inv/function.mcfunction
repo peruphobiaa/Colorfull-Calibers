@@ -1,0 +1,2 @@
+$execute if data entity @s Inventory[$(inv)].tag.weapon run function players:previews/inv/detected with storage minecraft:preview inventory
+$execute unless data entity @s Inventory[$(inv)].tag.weapon run function players:previews/inv/loop

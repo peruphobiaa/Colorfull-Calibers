@@ -1,0 +1,2 @@
+execute if score breakable.blocks fw.config matches 1 if block ~ ~ ~ #raycast:breakable run fill ~ ~ ~ ~ ~ ~ air destroy
+execute if block ~ ~ ~ #raycast:glass run function raycast:bullets/blocks/blocks/glass

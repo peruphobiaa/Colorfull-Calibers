@@ -1,0 +1,136 @@
+{
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"3": "fw:player/alex",
+		"4": "fw:player/steve",
+		"particle": "fw:player/steve"
+	},
+	"elements": [
+		{
+			"name": "left_arm_2nd_layer",
+			"from": [-4.28578, 0.74104, 10.81109],
+			"to": [-0.98578, 4.94104, 26.81109],
+			"rotation": {"angle": -45, "axis": "z", "origin": [-6.28798, 0.39104, 21.58326]},
+			"faces": {
+				"north": {"uv": [14.5, 12, 13.75, 13], "rotation": 180, "texture": "#3"},
+				"east": {"uv": [12, 13, 13, 16], "rotation": 270, "texture": "#3"},
+				"south": {"uv": [13.75, 13, 13, 12], "texture": "#3"},
+				"west": {"uv": [13.75, 13, 14.75, 16], "rotation": 90, "texture": "#3"},
+				"up": {"uv": [13, 13, 13.75, 16], "rotation": 180, "texture": "#3"},
+				"down": {"uv": [14.75, 13, 15.5, 16], "texture": "#3"}
+			}
+		},
+		{
+			"name": "left_arm",
+			"from": [-4.13578, 0.79104, 11.31109],
+			"to": [-1.13578, 4.79104, 26.31109],
+			"rotation": {"angle": -45, "axis": "z", "origin": [-6.28798, 0.39104, 21.58326]},
+			"faces": {
+				"north": {"uv": [10.5, 12, 9.75, 13], "rotation": 180, "texture": "#3"},
+				"east": {"uv": [8, 13, 9, 16], "rotation": 270, "texture": "#3"},
+				"south": {"uv": [9.75, 13, 9, 12], "texture": "#3"},
+				"west": {"uv": [9.75, 13, 10.75, 16], "rotation": 90, "texture": "#3"},
+				"up": {"uv": [9, 13, 9.75, 16], "rotation": 180, "texture": "#3"},
+				"down": {"uv": [10.75, 13, 11.5, 16], "texture": "#3"}
+			}
+		},
+		{
+			"name": "left_arm",
+			"from": [-4.89017, 0.99104, 11.30544],
+			"to": [-0.89017, 4.99104, 26.40544],
+			"rotation": {"angle": -45, "axis": "z", "origin": [-6.28798, 0.39104, 21.58326]},
+			"faces": {
+				"north": {"uv": [11, 12, 10, 13], "rotation": 180, "texture": "#4"},
+				"east": {"uv": [8, 13, 9, 16], "rotation": 270, "texture": "#4"},
+				"south": {"uv": [10, 13, 9, 12], "texture": "#4"},
+				"west": {"uv": [10, 13, 11, 16], "rotation": 90, "texture": "#4"},
+				"up": {"uv": [9, 13, 10, 16], "rotation": 180, "texture": "#4"},
+				"down": {"uv": [11, 13, 12, 16], "texture": "#4"}
+			}
+		},
+		{
+			"name": "left_arm_2nd_layer",
+			"from": [-5.09017, 0.89104, 10.80544],
+			"to": [-0.79017, 5.09104, 26.90544],
+			"rotation": {"angle": -45, "axis": "z", "origin": [-6.28798, 0.39104, 21.58326]},
+			"faces": {
+				"north": {"uv": [15, 12, 14, 13], "rotation": 180, "texture": "#4"},
+				"east": {"uv": [12, 13, 13, 16], "rotation": 270, "texture": "#4"},
+				"south": {"uv": [14, 13, 13, 12], "texture": "#4"},
+				"west": {"uv": [14, 13, 15, 16], "rotation": 90, "texture": "#4"},
+				"up": {"uv": [13, 13, 14, 16], "rotation": 180, "texture": "#4"},
+				"down": {"uv": [15, 13, 16, 16], "texture": "#4"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [-0.5, 2.25, -1.5],
+			"scale": [0, 0, 0]
+		},
+		"thirdperson_lefthand": {
+			"scale": [0, 0, 0]
+		},
+		"firstperson_righthand": {
+			"rotation": [15.5, 0, -19.5],
+			"translation": [-1.6, 19, 1],
+			"scale": [0.75, 0.75, 0.75]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-3, -0.5, 1],
+			"translation": [-3, 16, -8.5]
+		},
+		"ground": {
+			"translation": [8.5, -18.5, -4]
+		},
+		"gui": {
+			"rotation": [0, -95.5, 0],
+			"translation": [4.5, 2.5, 0],
+			"scale": [0, 0, 0]
+		},
+		"head": {
+			"translation": [0, -29, 0],
+			"scale": [1.6, 1.6, 1.6]
+		},
+		"fixed": {
+			"rotation": [0, -90, 0],
+			"translation": [4.75, 4, -1.25],
+			"scale": [0, 0, 0]
+		}
+	},
+	"groups": [
+		{
+			"name": "Player",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": [
+				{
+					"name": "left_main",
+					"origin": [8, 8, 8],
+					"color": 0,
+					"children": [
+						{
+							"name": "alex",
+							"origin": [5.3, 1.4, 17.3],
+							"color": 0,
+							"children": [0, 1]
+						},
+						{
+							"name": "steve",
+							"origin": [8, 8, 8],
+							"color": 0,
+							"children": [2, 3]
+						},
+						{
+							"name": "pin",
+							"origin": [8, 8, 8],
+							"color": 0,
+							"children": []
+						}
+					]
+				}
+			]
+		}
+	]
+}

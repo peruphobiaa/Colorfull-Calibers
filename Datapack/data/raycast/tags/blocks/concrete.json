@@ -1,0 +1,9 @@
+{
+"values": [
+"#raycast:wood",
+"#raycast:wool",
+"#raycast:soil",
+"#raycast:metals",
+"#raycast:breakable"
+]
+}

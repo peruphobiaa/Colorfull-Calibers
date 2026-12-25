@@ -1,0 +1,96 @@
+{
+    "sources": [
+        {"type": "single","resource": "fw:player/alex"},
+        {"type": "single","resource": "fw:player/steve"},
+        {"type": "single","resource": "fw:guns/01/smart_pistol"},
+        {"type": "single","resource": "fw:guns/01/optic_dot"},
+        {"type": "single","resource": "fw:guns/01/45acp"},
+
+        {"type": "single","resource": "fw:guns/02/groza_grenadier"},
+        {"type": "single","resource": "fw:guns/02/9x39mmfinal"},
+        {"type": "single","resource": "fw:guns/02/shoot_anim"},
+        {"type": "single","resource": "fw:guns/02/vog25"},
+        {"type": "single","resource": "fw:guns/02/groza_bolt"},
+
+        {"type": "single","resource": "fw:guns/03/p90"},
+        {"type": "single","resource": "fw:guns/03/optic"},
+        {"type": "single","resource": "fw:guns/03/01"},
+        {"type": "single","resource": "fw:guns/03/57x28mmfinal"},
+
+        {"type": "single","resource": "fw:guns/04/m24"},
+        {"type": "single","resource": "fw:guns/04/m24_bullet"},
+        {"type": "single","resource": "fw:guns/04/scope"},
+
+        {"type": "single","resource": "fw:guns/05/supernova"},
+        {"type": "single","resource": "fw:guns/05/shell"},
+        {"type": "single","resource": "fw:guns/05/sights"},
+
+        {"type": "single","resource": "fw:guns/06/r8"},
+        {"type": "single","resource": "fw:guns/06/sights"},
+        {"type": "single","resource": "fw:guns/06/357_magnum"},
+        {"type": "single","resource": "fw:guns/06/speed_loader"},
+
+        {"type": "single","resource": "fw:guns/07/m67"},
+        {"type": "single","resource": "fw:guns/07/r_loop"},
+
+        {"type": "single","resource": "fw:guns/08/bowieknife"},
+
+        {"type": "single","resource": "fw:guns/09/rpg7"},
+
+        {"type": "single","resource": "fw:guns/10/ruger57"},
+        {"type": "single","resource": "fw:guns/10/shoot"},
+
+        {"type": "single","resource": "fw:guns/11/g11"},
+        {"type": "single","resource": "fw:guns/11/01"},
+        {"type": "single","resource": "fw:guns/11/473x33mm"},
+        {"type": "single","resource": "fw:guns/11/scope"},
+
+        {"type": "single","resource": "fw:guns/12/ump45"},
+        {"type": "single","resource": "fw:guns/12/ump45_eotech"},
+        {"type": "single","resource": "fw:guns/12/01"},
+
+        {"type": "single","resource": "fw:guns/13/bfg50"},
+        {"type": "single","resource": "fw:guns/13/scope"},
+        {"type": "single","resource": "fw:guns/13/50bmg"},
+
+        {"type": "single","resource": "fw:guns/14/srm1216"},
+        {"type": "single","resource": "fw:guns/14/srm_coyote"},
+
+        {"type": "single","resource": "fw:guns/15/deagle"},
+
+        {"type": "single","resource": "fw:guns/16/bottle"},
+        {"type": "single","resource": "fw:guns/16/fabric"},
+        {"type": "single","resource": "fw:guns/16/thrown"},
+
+        {"type": "single","resource": "fw:guns/17/bat"},
+
+        {"type": "single","resource": "fw:casings/12"},
+        {"type": "single","resource": "fw:casings/45"},
+        {"type": "single","resource": "fw:casings/50"},
+        {"type": "single","resource": "fw:casings/67"},
+        {"type": "single","resource": "fw:casings/357"},
+        {"type": "single","resource": "fw:casings/939"},
+        {"type": "single","resource": "fw:casings/5728"},
+        {"type": "single","resource": "fw:casings/76251"},
+
+        {"type": "single","resource": "fw:blueprint/blueprint_blank"},
+        {"type": "single","resource": "fw:blueprint/folder_b"},
+        {"type": "single","resource": "fw:blueprint/manila_folder"},
+        {"type": "single","resource": "fw:blueprint/hologram_gradient"},
+        {"type": "single","resource": "fw:blueprint/guns/01"},
+        {"type": "single","resource": "fw:blueprint/guns/02"},
+        {"type": "single","resource": "fw:blueprint/guns/03"},
+        {"type": "single","resource": "fw:blueprint/guns/04"},
+        {"type": "single","resource": "fw:blueprint/guns/05"},
+        {"type": "single","resource": "fw:blueprint/guns/06"},
+        {"type": "single","resource": "fw:blueprint/guns/09"},
+
+        {"type": "single","resource": "fw:other/bullet_hole"},
+        {"type": "single","resource": "fw:other/knife_slash"},
+        {"type": "single","resource": "fw:other/muzzle_flash_1"},
+        {"type": "single","resource": "fw:other/spring_default"},
+        {"type": "single","resource": "fw:other/black"},
+
+        {"type": "directory", "source": "icons", "prefix":"icons/"}
+    ]
+}

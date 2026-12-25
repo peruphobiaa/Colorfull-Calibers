@@ -1,0 +1,73 @@
+{
+   "credit": "Made with Blockbench",
+   "parent": "fw:guns/06/shoot/03",
+   "ambientocclusion": false,
+   "display": {
+      "thirdperson_righthand": {
+         "scale": [
+            0,
+            0,
+            0
+         ]
+      },
+      "thirdperson_lefthand": {
+         "scale": [
+            0,
+            0,
+            0
+         ]
+      },
+      "firstperson_righthand": {
+         "rotation": [
+            32.0,
+            -0.5,
+            -3.0
+         ],
+         "translation": [
+            -6.710000000000001,
+            20.83,
+            7.4
+         ],
+         "scale": [
+            0.75,
+            0.75,
+            0.75
+         ]
+      },
+      "firstperson_lefthand": {
+         "scale": [
+            0,
+            0,
+            0
+         ]
+      },
+      "ground": {
+         "scale": [
+            0,
+            0,
+            0
+         ]
+      },
+      "gui": {
+         "scale": [
+            0,
+            0,
+            0
+         ]
+      },
+      "head": {
+         "scale": [
+            0,
+            0,
+            0
+         ]
+      },
+      "fixed": {
+         "scale": [
+            0,
+            0,
+            0
+         ]
+      }
+   }
+}

@@ -1,0 +1,89 @@
+{
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "fw:guns/06/r8",
+		"particle": "fw:player/steve"
+	},
+	"elements": [
+		{
+			"from": [7.58105, 7.71947, 8.00159],
+			"to": [8.41895, 8.34737, 8.60949],
+			"rotation": {"angle": -45, "axis": "x", "origin": [7.9475, 7.75131, 8.04943]},
+			"faces": {
+				"north": {"uv": [1, 7.75, 1.1875, 7.875], "texture": "#0"},
+				"east": {"uv": [9.5, 1, 9.5625, 1.125], "texture": "#0"},
+				"south": {"uv": [2, 7.75, 2.1875, 7.875], "texture": "#0"},
+				"west": {"uv": [9.5, 1.5, 9.5625, 1.625], "texture": "#0"},
+				"up": {"uv": [5.1875, 9.0625, 5, 9], "texture": "#0"},
+				"down": {"uv": [5.6875, 9, 5.5, 9.0625], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7.88105, 8.08184, 7.60032],
+			"to": [8.11895, 8.73474, 8.40822],
+			"rotation": {"angle": 0, "axis": "x", "origin": [8, 8.52079, 7.85427]},
+			"faces": {
+				"north": {"uv": [9.5, 1.5, 9.5625, 1.625], "rotation": 180, "texture": "#0"},
+				"east": {"uv": [9.5, 1.5, 9.5625, 1.625], "rotation": 180, "texture": "#0"},
+				"south": {"uv": [9.5, 1.5, 9.5625, 1.625], "rotation": 180, "texture": "#0"},
+				"west": {"uv": [9.5, 1.5, 9.5625, 1.625], "rotation": 180, "texture": "#0"},
+				"up": {"uv": [9.5, 1.5, 9.5625, 1.625], "rotation": 180, "texture": "#0"},
+				"down": {"uv": [9.5, 1.5, 9.5625, 1.625], "rotation": 180, "texture": "#0"}
+			}
+		},
+		{
+			"from": [7.58105, 7.27776, 7.97723],
+			"to": [8.41895, 7.90566, 8.18513],
+			"rotation": {"angle": 22.5, "axis": "x", "origin": [7.9475, 7.87382, 8.02506]},
+			"faces": {
+				"north": {"uv": [2.5, 7.75, 2.6875, 7.875], "texture": "#0"},
+				"east": {"uv": [2, 9.5, 2.0625, 9.625], "texture": "#0"},
+				"south": {"uv": [3, 7.75, 3.1875, 7.875], "texture": "#0"},
+				"west": {"uv": [2.5, 9.5, 2.5625, 9.625], "texture": "#0"},
+				"up": {"uv": [9.1875, 5.5625, 9, 5.5], "texture": "#0"},
+				"down": {"uv": [6.1875, 9, 6, 9.0625], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 0, 0.25]
+		},
+		"thirdperson_lefthand": {
+			"translation": [0, 0, 0.25]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 0, 17.5],
+			"translation": [-4.25, 5.25, 5.75]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, 0, 17.5],
+			"translation": [-4.25, 5.25, 5.75]
+		},
+		"ground": {
+			"translation": [0, -2.25, 0]
+		},
+		"gui": {
+			"rotation": [22, -144, 6.5],
+			"translation": [0.25, -0.5, 0.75],
+			"scale": [4, 4, 4]
+		},
+		"head": {
+			"rotation": [-64, 0, 0],
+			"translation": [-7, -26.25, -5.5],
+			"scale": [0, 0, 0]
+		},
+		"fixed": {
+			"rotation": [90, 54.75, -90],
+			"translation": [-0.25, 0, 0.75]
+		}
+	},
+	"groups": [
+		{
+			"name": "Trigger",
+			"origin": [7.95, 7.53865, 9.12994],
+			"color": 0,
+			"children": [0, 1, 2]
+		}
+	]
+}

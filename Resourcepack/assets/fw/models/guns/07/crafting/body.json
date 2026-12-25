@@ -1,0 +1,64 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "fw:guns/07/m67",
+		"particle": "fw:guns/07/m67"
+	},
+	"elements": [
+		{
+			"from": [7.1, 0.4, 7.1],
+			"to": [8.9, 2.2, 8.9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [6.6, 0, 6.825]},
+			"faces": {
+				"north": {"uv": [0, 0, 0.875, 0.875], "texture": "#0"},
+				"east": {"uv": [0, 1.5, 0.875, 2.375], "texture": "#0"},
+				"south": {"uv": [1.5, 0, 2.375, 0.875], "texture": "#0"},
+				"west": {"uv": [1.5, 1.5, 2.375, 2.375], "texture": "#0"},
+				"up": {"uv": [0.875, 3.875, 0, 3], "texture": "#0"},
+				"down": {"uv": [3.875, 0, 3, 0.875], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 7.25, 0.25]
+		},
+		"thirdperson_lefthand": {
+			"translation": [0, 7.25, 0.25]
+		},
+		"firstperson_righthand": {
+			"translation": [-4, 10.25, 4]
+		},
+		"firstperson_lefthand": {
+			"translation": [-4, 10.25, 4]
+		},
+		"ground": {
+			"translation": [0, 9, 0],
+			"scale": [1.65, 1.65, 1.65]
+		},
+		"gui": {
+			"rotation": [26, -141, 1],
+			"translation": [0.25, 24.25, 0],
+			"scale": [4, 4, 4]
+		},
+		"head": {
+			"translation": [0, -11, 0],
+			"scale": [2.53, 2.53, 2.53]
+		},
+		"fixed": {
+			"rotation": [0, 100, 0],
+			"translation": [0, 9.5, 0],
+			"scale": [1.51, 1.51, 1.51]
+		}
+	},
+	"groups": [
+		{
+			"name": "M67",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": [0]
+		}
+	]
+}

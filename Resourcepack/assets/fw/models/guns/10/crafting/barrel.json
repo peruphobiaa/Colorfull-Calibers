@@ -1,0 +1,68 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "fw:guns/10/ruger57",
+		"particle": "fw:guns/10/ruger57"
+	},
+	"elements": [
+		{
+			"from": [7.66387, 4.43207, 3.98],
+			"to": [8.06187, 4.83007, 11.078],
+			"rotation": {"angle": 45, "axis": "z", "origin": [7.78787, 4.85607, 7.029]},
+			"faces": {
+				"north": {"uv": [1, 8.75, 1.125, 8.875], "texture": "#0"},
+				"east": {"uv": [3, 1.75, 4.5, 1.875], "texture": "#0"},
+				"south": {"uv": [8.75, 1, 8.875, 1.125], "texture": "#0"},
+				"west": {"uv": [3, 2.25, 4.5, 2.375], "texture": "#0"},
+				"up": {"uv": [2.125, 4.25, 2, 2.75], "texture": "#0"},
+				"down": {"uv": [3.125, 2.75, 3, 4.25], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [90, 0, 0],
+			"translation": [0.25, 1.5, 4.25]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [90, 0, 0],
+			"translation": [0.25, 1.5, 4.25]
+		},
+		"firstperson_righthand": {
+			"rotation": [74.5, 0, 0],
+			"translation": [-2.5, 5.75, 5]
+		},
+		"firstperson_lefthand": {
+			"rotation": [74.5, 0, 0],
+			"translation": [-2.5, 5.75, 5]
+		},
+		"ground": {
+			"translation": [0, 4, 0]
+		},
+		"gui": {
+			"rotation": [26, -141, 1],
+			"translation": [0.5, 6.25, 0],
+			"scale": [2.07, 2.07, 2.07]
+		},
+		"head": {
+			"rotation": [-85.25, 0, 0],
+			"translation": [-7, -23.75, -0.5],
+			"scale": [0.51, 0.51, 0.51]
+		},
+		"fixed": {
+			"rotation": [91, 44, -86],
+			"translation": [4, 3, 1.25],
+			"scale": [1.42, 1.42, 1.42]
+		}
+	},
+	"groups": [
+		{
+			"name": "Barrel",
+			"origin": [7.47071, 0, 6.679],
+			"color": 0,
+			"children": [0]
+		}
+	]
+}

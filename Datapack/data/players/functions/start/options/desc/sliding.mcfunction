@@ -1,0 +1,1 @@
+tellraw @s ["",{"text":"Sliding","color":"gold"},{"text":" allows you to slide by holding the sneak key in the air while sprinting."}]

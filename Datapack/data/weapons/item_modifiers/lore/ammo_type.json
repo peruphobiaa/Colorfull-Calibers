@@ -1,0 +1,92 @@
+[
+  {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Caliber: ",
+        "extra": [{"text": "9x39mm","color": "gold","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.ammotype": 939}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Caliber: ",
+        "extra": [{"text": "12 Gauge","color": "gold","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.ammotype": 12}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Caliber: ",
+        "extra": [{"text": "40mm VOG-25 Grenade","color": "gold","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.ammotype": 40}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Caliber: ",
+        "extra": [{"text": ".45 ACP","color": "gold","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.ammotype": 45}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Caliber: ",
+        "extra": [{"text": "50 BMG","color": "gold","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.ammotype": 50}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Caliber: ",
+        "extra": [{"text": "5.7x28mm","color": "gold","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.ammotype": 5728}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Caliber: ",
+        "extra": [{"text": "85mm PG-7 Rocket","color": "gold","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.ammotype": 85}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Caliber: ",
+        "extra": [{"text": ".357 Magnum","color": "gold","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.ammotype": 357}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Caliber: ",
+        "extra": [{"text": "4.73x33mm","color": "gold","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.ammotype": 47333}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Caliber: ",
+        "extra": [{"text": "7.62x51mm","color": "gold","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.ammotype": 76251}}]
+    }
+]

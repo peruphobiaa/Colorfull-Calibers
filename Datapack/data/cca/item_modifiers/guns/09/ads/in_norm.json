@@ -1,0 +1,8 @@
+[
+    {"function": "minecraft:set_nbt","tag": "{CustomModelData:3501}","conditions": [{"condition": "minecraft:entity_scores","entity": "this","scores": { "fwg.ads" : 18}}]},
+    {"function": "minecraft:set_nbt","tag": "{CustomModelData:3502}","conditions": [{"condition": "minecraft:entity_scores","entity": "this","scores": { "fwg.ads" : 15}}]},
+    {"function": "minecraft:set_nbt","tag": "{CustomModelData:3503}","conditions": [{"condition": "minecraft:entity_scores","entity": "this","scores": { "fwg.ads" : 12}}]},
+    {"function": "minecraft:set_nbt","tag": "{CustomModelData:3504}","conditions": [{"condition": "minecraft:entity_scores","entity": "this","scores": { "fwg.ads" : 9}}]},
+    {"function": "minecraft:set_nbt","tag": "{CustomModelData:3505}","conditions": [{"condition": "minecraft:entity_scores","entity": "this","scores": { "fwg.ads" : 6}}]}
+  ]
+  

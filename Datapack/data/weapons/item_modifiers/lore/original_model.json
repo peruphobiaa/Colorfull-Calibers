@@ -1,0 +1,147 @@
+[
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Original Model: ",
+        "extra": [{"text": "Unknown","color": "gray","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 1}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Original Model: ",
+        "extra": [{"text": "OTs-14-4A 9/40 Groza-4","color": "gray","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 2}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Original Model: ",
+        "extra": [{"text": "FN P90","color": "gray","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 3}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Original Model: ",
+        "extra": [{"text": "Remington M24","color": "gray","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 4}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Original Model: ",
+        "extra": [{"text": "Benelli Supernova","color": "gray","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 5}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Original Model: ",
+        "extra": [{"text": "S&W Model 327 TRR8","color": "gray","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 6}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Original Model: ",
+        "extra": [{"text": "M67 grenade","color": "gray","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 7}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Original Model: ",
+        "extra": [{"text": "Bowie Knife","color": "gray","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 8}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Original Model: ",
+        "extra": [{"text": "RPG-7","color": "gray","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 9}}]
+    },
+
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Original Model: ",
+        "extra": [{"text": "Ruger-5.7","color": "gray","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 10}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Original Model: ",
+        "extra": [{"text": "Heckler & Koch G11","color": "gray","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 11}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Original Model: ",
+        "extra": [{"text": "Heckler & Koch UMP45","color": "gray","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 12}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Original Model: ",
+        "extra": [{"text": "Serbu BFG-50","color": "gray","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 13}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Original Model: ",
+        "extra": [{"text": "SRM Arms Model 1216","color": "gray","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 14}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Original Model: ",
+        "extra": [{"text": "Desert Eagle","color": "gray","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 15}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Original Model: ",
+        "extra": [{"text": "Molotov","color": "gray","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 16}}]
+    }
+]

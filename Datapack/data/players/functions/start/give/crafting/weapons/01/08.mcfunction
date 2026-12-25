@@ -1,0 +1,1 @@
+give @p paper{display:{Name:'{"text":"Blueprint W-08 (Starman)","color":"#1F87FF","italic":false}'},CustomModelData:1108,blueprint:1b,stats:{type:1,item:8}} 1

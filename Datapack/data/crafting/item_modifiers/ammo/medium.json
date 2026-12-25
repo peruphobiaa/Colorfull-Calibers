@@ -1,0 +1,28 @@
+[
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Medium Ammo Blueprint (9x39mm)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:3,item:1,ammo:939}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{item:0}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Medium Ammo Blueprint (9x39mm)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:3,item:1,ammo:939}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{item:3}}}}"}}]
+  },
+
+
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Medium Ammo Blueprint (.357 Magnum)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:3,item:2,ammo:357}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{item:1}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Medium Ammo Blueprint (4.73x33mm)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:3,item:3,ammo:47333}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{item:2}}}}"}}]
+  }
+]

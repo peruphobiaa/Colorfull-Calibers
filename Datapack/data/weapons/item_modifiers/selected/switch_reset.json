@@ -1,0 +1,16 @@
+[
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{switch:0b}",
+    "conditions": [
+      {
+        "condition": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+          "type": "minecraft:player",
+          "nbt": "{SelectedItem:{tag:{switch:1b}}}"
+        }
+      }
+    ]
+  }
+]

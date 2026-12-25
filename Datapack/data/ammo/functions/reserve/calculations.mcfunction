@@ -1,0 +1,1 @@
+$execute store result score #reserve fwa.stats run clear @s flint{calibre:$(cal)} 0

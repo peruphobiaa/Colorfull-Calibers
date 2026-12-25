@@ -1,0 +1,23 @@
+red
+groza - 2
+deagle - 15
+
+orange
+trr8 - 6
+rooger - 10
+
+yellow
+p90 - 3
+ump - 12
+
+green
+m24 - 4
+g11 - 11
+
+blue
+glonk - 1
+aerial - 14
+
+purple
+soupnova - 5
+cherie - 13

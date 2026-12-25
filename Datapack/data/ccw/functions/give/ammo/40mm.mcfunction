@@ -1,0 +1,1 @@
+give @s flint{display:{Name:'{"text":"40mm VOG-25 Grenade","italic":false}'},CustomModelData:1108,calibre:40} 64

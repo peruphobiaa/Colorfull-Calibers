@@ -1,0 +1,2 @@
+{"condition": "minecraft:entity_scores","entity": "this","scores": {
+      "fwg.reload": 0, "fwg.cooldown": 0, "fwg.draw": {"min": 0,"max": 5}}}

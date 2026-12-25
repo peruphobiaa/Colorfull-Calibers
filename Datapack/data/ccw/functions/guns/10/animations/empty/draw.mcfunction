@@ -1,0 +1,1 @@
+item modify entity @s weapon.mainhand cca:guns/10/draw/empty

@@ -1,0 +1,122 @@
+{
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"textures": {
+		"2": "fw:guns/02/groza_bolt",
+		"particle": "fw:player/steve"
+	},
+	"elements": [
+		{
+			"from": [7.61103, 7.51234, 9.71725],
+			"to": [8.17173, 7.93287, 9.8107],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5.41495, -4.07546, 2.56832]},
+			"faces": {
+				"north": {"uv": [6, 6, 6.5, 6.5], "texture": "#2"},
+				"east": {"uv": [8, 0, 8.25, 0.5], "texture": "#2"},
+				"south": {"uv": [7, 0, 7.5, 0.5], "texture": "#2"},
+				"west": {"uv": [8, 1, 8.25, 1.5], "texture": "#2"},
+				"up": {"uv": [4.5, 8.25, 4, 8], "texture": "#2"},
+				"down": {"uv": [5.5, 8, 5, 8.25], "texture": "#2"}
+			}
+		},
+		{
+			"from": [8.17173, 7.46562, 9.67052],
+			"to": [9.2464, 7.97959, 9.85742],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5.41495, -4.07546, 2.56832]},
+			"faces": {
+				"north": {"uv": [6, 0, 7, 0.5], "texture": "#2"},
+				"east": {"uv": [6, 8, 6.25, 8.5], "texture": "#2"},
+				"south": {"uv": [6, 1, 7, 1.5], "texture": "#2"},
+				"west": {"uv": [8, 6, 8.25, 6.5], "texture": "#2"},
+				"up": {"uv": [8, 1.25, 7, 1], "texture": "#2"},
+				"down": {"uv": [5, 7, 4, 7.25], "texture": "#2"}
+			}
+		},
+		{
+			"from": [7.61103, 7.08352, 9.25],
+			"to": [7.7512, 8.16649, 13.30547],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5.41495, -4.07546, 2.56832]},
+			"faces": {
+				"north": {"uv": [5, 7, 5.25, 8], "texture": "#2"},
+				"east": {"uv": [2, 0, 6, 1], "texture": "#2"},
+				"south": {"uv": [6, 7, 6.25, 8], "texture": "#2"},
+				"west": {"uv": [2, 1, 6, 2], "texture": "#2"},
+				"up": {"uv": [0.25, 10, 0, 6], "texture": "#2"},
+				"down": {"uv": [1.25, 6, 1, 10], "texture": "#2"}
+			}
+		},
+		{
+			"from": [6.97086, 8.08352, 7.25],
+			"to": [7.61103, 8.66649, 13.30547],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5.37478, -4.07546, 2.56832]},
+			"faces": {
+				"north": {"uv": [4, 6, 4.75, 6.5], "texture": "#2"},
+				"east": {"uv": [4, 4, 10, 4.5], "texture": "#2"},
+				"south": {"uv": [5, 6, 5.75, 6.5], "texture": "#2"},
+				"west": {"uv": [4, 5, 10, 5.5], "texture": "#2"},
+				"up": {"uv": [0.75, 6, 0, 0], "texture": "#2"},
+				"down": {"uv": [1.75, 0, 1, 6], "texture": "#2"}
+			}
+		},
+		{
+			"from": [7.13248, 8.23714, 1.1823],
+			"to": [7.44941, 8.51287, 8.26223],
+			"rotation": {"angle": 45, "axis": "z", "origin": [7.29095, 8.37501, 5.72227]},
+			"faces": {
+				"north": {"uv": [7, 6, 7.5, 6.5], "texture": "#2"},
+				"east": {"uv": [2, 2, 9, 2.5], "texture": "#2"},
+				"south": {"uv": [7, 7, 7.5, 7.5], "texture": "#2"},
+				"west": {"uv": [2, 3, 9, 3.5], "texture": "#2"},
+				"up": {"uv": [2.5, 11, 2, 4], "texture": "#2"},
+				"down": {"uv": [3.5, 4, 3, 11], "texture": "#2"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [90, 0, 0],
+			"translation": [0.25, 2, 1],
+			"scale": [0.72, 0.72, 0.72]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [90, 0, 0],
+			"translation": [0.25, 2, 1],
+			"scale": [0.72, 0.72, 0.72]
+		},
+		"firstperson_righthand": {
+			"rotation": [75, 2, 4],
+			"translation": [-4.6, 4.75, 4]
+		},
+		"firstperson_lefthand": {
+			"rotation": [75, 2, 4],
+			"translation": [-4.6, 4.75, 4]
+		},
+		"ground": {
+			"rotation": [0, 0, 90],
+			"translation": [0, -2.5, 0]
+		},
+		"gui": {
+			"rotation": [26, -141, 1],
+			"translation": [-1.5, 0.5, 0],
+			"scale": [1.65, 1.65, 1.65]
+		},
+		"head": {
+			"rotation": [-90.94, 32.27, 87.32],
+			"translation": [-1.75, -14.75, 3.75],
+			"scale": [0, 0, 0]
+		},
+		"fixed": {
+			"rotation": [91, 44, -86],
+			"translation": [0, -1, 0],
+			"scale": [1.22, 1.22, 1.22]
+		}
+	},
+	"groups": [
+		{
+			"name": "Charging Bolt",
+			"origin": [7.39258, 7.79818, 6.1675],
+			"color": 0,
+			"children": [0, 1, 2, 3, 4]
+		}
+	]
+}

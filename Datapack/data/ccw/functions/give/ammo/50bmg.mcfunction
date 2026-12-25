@@ -1,0 +1,1 @@
+give @s flint{display:{Name:'{"text":"50 BMG","italic":false}'},CustomModelData:1110,calibre:50} 64

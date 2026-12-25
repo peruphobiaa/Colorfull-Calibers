@@ -1,0 +1,1 @@
+give @s flint{display:{Name:'{"text":".357 Magnum","italic":false}'},CustomModelData:1106,calibre:357} 64

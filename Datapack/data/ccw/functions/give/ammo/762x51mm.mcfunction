@@ -1,0 +1,1 @@
+give @s flint{display:{Name:'{"text":"7.62x51mm","italic":false}'},CustomModelData:1104,calibre:76251} 64

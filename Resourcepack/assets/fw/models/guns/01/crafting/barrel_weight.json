@@ -1,0 +1,91 @@
+{
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"texture_size": [4, 4],
+	"textures": {
+		"0": "fw:guns/01/smart_pistol",
+		"particle": "fw:player/steve"
+	},
+	"elements": [
+		{
+			"from": [7.23125, 4.27773, 5.38625],
+			"to": [8.76875, 6.73773, 7.84625],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.385, 1.51023, 12.15125]},
+			"faces": {
+				"north": {"uv": [5.25, 2.5, 5.875, 3.5], "texture": "#0"},
+				"east": {"uv": [0.75, 4.25, 1.75, 5.25], "texture": "#0"},
+				"south": {"uv": [5.25, 3.75, 5.875, 4.75], "texture": "#0"},
+				"west": {"uv": [2, 4.25, 3, 5.25], "texture": "#0"},
+				"up": {"uv": [5.875, 6, 5.25, 5], "texture": "#0"},
+				"down": {"uv": [1.375, 5.5, 0.75, 6.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7.23125, 4.27773, 7.84625],
+			"to": [8.76875, 5.20023, 10.92125],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.385, 1.51023, 11.53625]},
+			"faces": {
+				"north": {"uv": [8, 0, 8.625, 0.375], "texture": "#0"},
+				"east": {"uv": [6.25, 5.5, 7.5, 5.875], "texture": "#0"},
+				"south": {"uv": [8, 0.75, 8.625, 1.125], "texture": "#0"},
+				"west": {"uv": [5.5, 6.75, 6.75, 7.125], "texture": "#0"},
+				"up": {"uv": [5.625, 1.25, 5, 0], "texture": "#0"},
+				"down": {"uv": [4.375, 5, 3.75, 6.25], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [90, 0, 0],
+			"translation": [0.25, 2, 1.5],
+			"scale": [0.51, 0.51, 0.51]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [90, 0, 0],
+			"translation": [0.25, 2, 1.5],
+			"scale": [0.51, 0.51, 0.51]
+		},
+		"firstperson_righthand": {
+			"translation": [-1.25, 5, 0.5]
+		},
+		"firstperson_lefthand": {
+			"translation": [-1.25, 5, 0.5]
+		},
+		"gui": {
+			"rotation": [16, -144, 7],
+			"translation": [0.5, 2.75, 0],
+			"scale": [1.49, 1.49, 1.49]
+		},
+		"head": {
+			"rotation": [-64, 0, 0],
+			"translation": [-7, -29, -6.75],
+			"scale": [0, 0, 0]
+		},
+		"fixed": {
+			"rotation": [90, 54.75, -90],
+			"translation": [0.75, 1.25, 0]
+		}
+	},
+	"groups": [
+		{
+			"name": "Pistol",
+			"origin": [8, 8, 7.74593],
+			"color": 0,
+			"children": [
+				{
+					"name": "Barrel",
+					"origin": [8, 8, 7.74593],
+					"color": 0,
+					"children": [
+						{
+							"name": "Barrel Weight",
+							"origin": [8, 8, 7.74593],
+							"color": 0,
+							"children": [0, 1]
+						}
+					]
+				}
+			]
+		}
+	]
+}

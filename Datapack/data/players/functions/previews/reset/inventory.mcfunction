@@ -1,0 +1,1 @@
+$item modify entity @s inventory.$(slot) weapons:selected/preview

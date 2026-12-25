@@ -1,0 +1,56 @@
+[
+  {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Firemode: ",
+        "extra": [{"text": "Semi-Automatic","color": "white","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.firetype": 0}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Firemode: ",
+        "extra": [{"text": "Fully-Automatic","color": "white","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.firetype": 1}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Firemode: ",
+        "extra": [{"text": "Throwable","color": "white","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.firetype": 2}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Firemode: ",
+        "extra": [{"text": "Melee","color": "white","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.firetype": 3}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Firemode: ",
+        "extra": [{"text": "Projectile","color": "white","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.firetype": 4}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Firemode: ",
+        "extra": [{"text": "Burst","color": "white","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.firetype": 5}}]
+    }
+]

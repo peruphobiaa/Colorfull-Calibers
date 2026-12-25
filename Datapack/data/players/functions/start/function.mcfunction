@@ -1,0 +1,5 @@
+#tellraw @a ["",{"text":"[COLOURFUL CALIBERS - STUDIO HK]\n"},{"text":"Please click START to load the datapack.\n"},{"text":"[","color":"white"},{"text":"START","color":"gold","clickEvent":{"action":"run_command","value":"/execute as @s run function players:start/options/begin"}},{"text":"]","color":"white"},{"text":"\n["},{"text":"OPTIONS","color":"gold","clickEvent":{"action":"run_command","value":"/execute as @s run function players:start/options/tellraw"}},{"text":"]"},{"text":"\n["},{"text":"CREDITS","color":"gold","clickEvent":{"action":"run_command","value":"/execute as @s run function players:start/options/credits"}},{"text":"]"}]
+
+tellraw @a ["",{"text":"\nReloaded...\n"},{"text":"["},{"text":"RE-INITIATE DATAPACK","color":"gold","clickEvent":{"action":"run_command","value":"/execute as @s run function players:start/options/begin"}},{"text":"]"},{"text":"\n["},{"text":"SERVER SETTINGS","color":"gold","clickEvent":{"action":"run_command","value":"/execute as @s run function players:start/options/srv_settings"}},{"text":"]\n"}]
+
+execute as @a at @s run playsound fw:05_pump player @a

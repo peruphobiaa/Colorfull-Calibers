@@ -1,0 +1,22 @@
+{
+  "function": "minecraft:set_lore",
+  "entity": "this",
+  "lore": [
+    {
+      "text": "Magazine Capacity: ",
+      "extra": [
+        {
+          "score": {
+            "objective": "fwg.lore",
+            "name": "magSize"
+          },
+          "color": "gold",
+          "italic": false
+        }
+      ],
+      "color": "dark_gray",
+      "italic": false
+    }
+  ],
+  "replace": false
+}

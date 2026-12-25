@@ -1,0 +1,4 @@
+[
+  {"condition": "minecraft:all_of","terms": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.burst": {"min": 1,"max": 9999},"fwg.burst_tick": 0,"fwg.magsize": {"min": 1,"max": 9999}}
+      }]}]

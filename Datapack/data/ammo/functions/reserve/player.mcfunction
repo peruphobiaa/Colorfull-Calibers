@@ -1,0 +1,1 @@
+$execute store result score @s fwa.rounds run clear @s flint{calibre:$(cal)} 0

@@ -1,0 +1,105 @@
+[
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Weapon Blueprint [SWITCH TO OFFHAND TO CYCLE]\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:-1,item:0}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{type:-1,item:16}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Drop to Write: W-01 Hermes Message (lvl.15)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:-1,item:1}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{type:-1,item:0}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Drop to Write: W-02 Ares Harbinger (lvl.18)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:-1,item:2}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{type:-1,item:1}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Drop to Write: W-03 Hades Wrath (lvl.20)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:-1,item:3}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{type:-1,item:2}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Drop to Write: W-04 Zeus Lightning Bolt (lvl.35)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:-1,item:4}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{type:-1,item:3}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Drop to Write: W-05 Cosmic Girl (lvl.30)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:-1,item:5}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{type:-1,item:4}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Drop to Write: W-06 Space Cowboy (lvl.19)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:-1,item:6}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{type:-1,item:5}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Drop to Write: W-07 Doctors Repellant (lvl.23)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:-1,item:7}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{type:-1,item:6}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Drop to Write: W-08 Starman (lvl.25)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:-1,item:8}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{type:-1,item:7}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Drop to Write: W-09 Cities in Dust (lvl.32)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:-1,item:9}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{type:-1,item:8}}}}"}}]
+  },
+
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Drop to Write: W-10 Gemini (lvl.8)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:-1,item:10}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{type:-1,item:9}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Drop to Write: W-11 Poison (lvl.25)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:-1,item:11}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{type:-1,item:10}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Drop to Write: W-12 Bumblebee (lvl.15)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:-1,item:12}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{type:-1,item:11}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Drop to Write: W-13 Cherie (lvl.30)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:-1,item:13}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{type:-1,item:12}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Drop to Write: W-14 Aerial (lvl.20)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:-1,item:14}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{type:-1,item:13}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Drop to Write: W-15 Savage (lvl.16)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:-1,item:15}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{type:-1,item:14}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Drop to Write: W-16 Disco Inferno (lvl.3)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:-1,item:16}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{type:-1,item:15}}}}"}}]
+  }
+]

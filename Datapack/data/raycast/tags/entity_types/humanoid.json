@@ -1,0 +1,19 @@
+{
+    "values": [
+        "minecraft:player",
+        "minecraft:zombie",
+        "minecraft:zombie_villager",
+        "minecraft:skeleton",
+        "minecraft:drowned",
+        "minecraft:husk",
+        "minecraft:stray",
+        "minecraft:villager",
+        "minecraft:pillager",
+        "minecraft:illusioner",
+        "minecraft:vindicator",
+        "minecraft:creeper",
+        "minecraft:witch",
+        "minecraft:wandering_trader",
+        "minecraft:warden"
+    ]
+}

@@ -1,0 +1,85 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+      "layer0": "minecraft:item/stick"
+    },
+    "overrides": [
+        { "predicate": {"custom_model_data": 1000}, "model": "fw:guns/07/idle/preview"},
+        { "predicate": {"custom_model_data": 1001}, "model": "fw:guns/07/idle/starting"},
+
+        { "predicate": {"custom_model_data": 1101}, "model": "fw:guns/07/draw/01"},
+        { "predicate": {"custom_model_data": 1102}, "model": "fw:guns/07/draw/02"},
+        { "predicate": {"custom_model_data": 1103}, "model": "fw:guns/07/draw/03"},
+        { "predicate": {"custom_model_data": 1104}, "model": "fw:guns/07/draw/04"},
+        { "predicate": {"custom_model_data": 1105}, "model": "fw:guns/07/draw/05"},
+        { "predicate": {"custom_model_data": 1106}, "model": "fw:guns/07/draw/06"},
+        { "predicate": {"custom_model_data": 1107}, "model": "fw:guns/07/draw/07"},
+
+        { "predicate": {"custom_model_data": 1201}, "model": "fw:guns/07/pin/01"},
+        { "predicate": {"custom_model_data": 1202}, "model": "fw:guns/07/pin/02"},
+        { "predicate": {"custom_model_data": 1203}, "model": "fw:guns/07/pin/03"},
+        { "predicate": {"custom_model_data": 1204}, "model": "fw:guns/07/pin/04"},
+        { "predicate": {"custom_model_data": 1205}, "model": "fw:guns/07/pin/05"},
+        { "predicate": {"custom_model_data": 1206}, "model": "fw:guns/07/pin/06"},
+        { "predicate": {"custom_model_data": 1207}, "model": "fw:guns/07/pin/07"},
+        { "predicate": {"custom_model_data": 1208}, "model": "fw:guns/07/pin/08"},
+        { "predicate": {"custom_model_data": 1209}, "model": "fw:guns/07/pin/09"},
+
+        { "predicate": {"custom_model_data": 1301}, "model": "fw:guns/07/throw/01"},
+        { "predicate": {"custom_model_data": 1302}, "model": "fw:guns/07/throw/02"},
+        { "predicate": {"custom_model_data": 1303}, "model": "fw:guns/07/throw/03"},
+        { "predicate": {"custom_model_data": 1304}, "model": "fw:guns/07/throw/04"},
+        { "predicate": {"custom_model_data": 1305}, "model": "fw:guns/07/throw/05"},
+        { "predicate": {"custom_model_data": 1306}, "model": "fw:guns/07/throw/06"},
+        { "predicate": {"custom_model_data": 1307}, "model": "fw:guns/07/throw/07"},
+
+        { "predicate": {"custom_model_data": 1401}, "model": "fw:guns/07/toss/01"},
+        { "predicate": {"custom_model_data": 1402}, "model": "fw:guns/07/toss/02"},
+        { "predicate": {"custom_model_data": 1403}, "model": "fw:guns/07/toss/03"},
+        { "predicate": {"custom_model_data": 1404}, "model": "fw:guns/07/toss/04"},
+        { "predicate": {"custom_model_data": 1405}, "model": "fw:guns/07/toss/05"},
+
+        { "predicate": {"custom_model_data": 1501}, "model": "fw:guns/07/thrown/loop"},
+        { "predicate": {"custom_model_data": 1502}, "model": "fw:guns/07/idle/ground"},
+
+        { "predicate": {"custom_model_data": 2000}, "model": "fw:guns/16/idle/preview"},
+        { "predicate": {"custom_model_data": 2001}, "model": "fw:guns/16/idle/starting"},
+        { "predicate": {"custom_model_data": 2002}, "model": "fw:guns/16/idle/thrown"},
+
+        { "predicate": {"custom_model_data": 2101}, "model": "fw:guns/16/draw/1"},
+        { "predicate": {"custom_model_data": 2102}, "model": "fw:guns/16/draw/2"},
+        { "predicate": {"custom_model_data": 2103}, "model": "fw:guns/16/draw/3"},
+        { "predicate": {"custom_model_data": 2104}, "model": "fw:guns/16/draw/4"},
+        { "predicate": {"custom_model_data": 2105}, "model": "fw:guns/16/draw/5"},
+        { "predicate": {"custom_model_data": 2106}, "model": "fw:guns/16/draw/6"},
+
+        { "predicate": {"custom_model_data": 2201}, "model": "fw:guns/16/throw/1"},
+        { "predicate": {"custom_model_data": 2202}, "model": "fw:guns/16/throw/2"},
+        { "predicate": {"custom_model_data": 2203}, "model": "fw:guns/16/throw/3"},
+        { "predicate": {"custom_model_data": 2204}, "model": "fw:guns/16/throw/4"},
+        { "predicate": {"custom_model_data": 2205}, "model": "fw:guns/16/throw/5"},
+        { "predicate": {"custom_model_data": 2206}, "model": "fw:guns/16/throw/6"},
+        { "predicate": {"custom_model_data": 2207}, "model": "fw:guns/16/throw/7"},
+        { "predicate": {"custom_model_data": 2208}, "model": "fw:guns/16/throw/8"},
+        { "predicate": {"custom_model_data": 2209}, "model": "fw:guns/16/throw/9"},
+        { "predicate": {"custom_model_data": 2210}, "model": "fw:guns/16/throw/10"},
+        { "predicate": {"custom_model_data": 2211}, "model": "fw:guns/16/throw/11"},
+        { "predicate": {"custom_model_data": 2212}, "model": "fw:guns/16/throw/12"},
+        { "predicate": {"custom_model_data": 2213}, "model": "fw:guns/16/throw/13"},
+        { "predicate": {"custom_model_data": 2214}, "model": "fw:guns/16/throw/14"},
+        { "predicate": {"custom_model_data": 2215}, "model": "fw:guns/16/throw/15"},
+        { "predicate": {"custom_model_data": 2216}, "model": "fw:guns/16/throw/16"},
+        { "predicate": {"custom_model_data": 2217}, "model": "fw:guns/16/throw/17"},
+
+        { "predicate": {"custom_model_data": 2301}, "model": "fw:guns/ads_base/9"},
+        { "predicate": {"custom_model_data": 2302}, "model": "fw:guns/ads_base/10"},
+        { "predicate": {"custom_model_data": 2303}, "model": "fw:guns/ads_base/11"},
+        { "predicate": {"custom_model_data": 2304}, "model": "fw:guns/ads_base/12"},
+        { "predicate": {"custom_model_data": 2305}, "model": "fw:guns/ads_base/13"},
+        { "predicate": {"custom_model_data": 2306}, "model": "fw:guns/ads_base/14"},
+        { "predicate": {"custom_model_data": 2307}, "model": "fw:guns/ads_base/15"},
+        { "predicate": {"custom_model_data": 2308}, "model": "fw:guns/ads_base/5"},
+        { "predicate": {"custom_model_data": 2309}, "model": "fw:guns/ads_base/6"}
+        
+	]
+}

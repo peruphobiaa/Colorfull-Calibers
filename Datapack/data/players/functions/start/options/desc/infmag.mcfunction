@@ -1,0 +1,1 @@
+tellraw @s ["",{"text":"Infinite Mag","color":"gold"},{"text":" prevents weapons from using up the ammo in your mag, so you never have to reload."}]

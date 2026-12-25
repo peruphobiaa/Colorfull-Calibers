@@ -1,0 +1,1 @@
+tellraw @s ["",{"text":"ADS","color":"gold"},{"text":" allows you to use iron sights on weapons by holding the sneak key."}]

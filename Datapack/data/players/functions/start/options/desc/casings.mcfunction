@@ -1,0 +1,1 @@
+tellraw @s ["",{"text":"Casings","color":"gold"},{"text":" are bullet shells that are ejected after firing. "}]

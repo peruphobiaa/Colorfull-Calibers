@@ -1,0 +1,131 @@
+[
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Delivering lead between worlds.",
+        "color": "white","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 1}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Bloodlust incoming.",
+        "color": "white","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 2}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "The underworld has spoken.",
+        "color": "white","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 3}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "The bane of the gods, in one fell swoop.",
+        "color": "white","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 4}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Sends 'em into hyperspace.",
+        "color": "white","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 5}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Bang...",
+        "color": "white","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 6}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "An apple a day...",
+        "color": "white","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 7}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "That weren't no D.J. that was hazy cosmic jive",
+        "color": "white","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 8}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Melting bodies, creating blankets of cinders",
+        "color": "white","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 9}}]
+    },
+
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Gets the job done.",
+        "color": "white","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 10}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "One wrong move and you're dead.",
+        "color": "white","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 11}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Float like a butterfly, sting like a bee.",
+        "color": "white","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 12}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "One shot is all it takes.",
+        "color": "white","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 13}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Kicking up the ground, soaring up the sky with you.",
+        "color": "white","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 14}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Classy, bougie, ratchet.",
+        "color": "white","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 15}}]
+    },
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "The heat was on, risin' to the top.",
+        "color": "white","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 16}}]
+    }
+]

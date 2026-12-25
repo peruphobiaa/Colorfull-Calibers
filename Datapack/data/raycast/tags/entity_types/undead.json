@@ -1,0 +1,17 @@
+{
+    "values": [
+        "minecraft:drowned",
+        "minecraft:husk",
+        "minecraft:illusioner",
+        "minecraft:zombie",
+        "minecraft:zombified_piglin",
+        "minecraft:zombie_villager",
+        "minecraft:skeleton",
+        "minecraft:stray",
+        "minecraft:skeleton_horse",
+        "minecraft:wither_skeleton",
+        "minecraft:zombie_horse",
+        "minecraft:wither",
+        "minecraft:giant"
+    ]
+}

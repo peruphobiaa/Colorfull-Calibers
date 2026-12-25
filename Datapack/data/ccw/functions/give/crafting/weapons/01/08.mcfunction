@@ -1,0 +1,2 @@
+give @p flint{display:{Name:'{"text":"W-08 Blade","color":"#1F87FF","italic":false}'},CustomModelData:10800,part:1b,stats:{id:8,part:1}} 1
+give @p flint{display:{Name:'{"text":"W-08 Handle","color":"#1F87FF","italic":false}'},CustomModelData:10801,part:1b,stats:{id:8,part:2}} 1

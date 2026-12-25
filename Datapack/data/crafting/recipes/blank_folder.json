@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "pbl",
+        "pb ",
+        "pb "
+    ],
+    "key": {
+        "p": {
+            "item": "minecraft:paper"
+        },
+        "b": {
+            "item": "minecraft:blue_dye"
+        },
+        "l": {
+            "item": "minecraft:leather"
+        }
+    },
+    "result": {
+        "item": "minecraft:knowledge_book",
+        "count": 1
+    }
+}

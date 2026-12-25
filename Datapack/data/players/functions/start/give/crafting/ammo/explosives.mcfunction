@@ -1,0 +1,1 @@
+give @p paper{display:{Name:'{"text":"Explosives Blueprints (Empty)","color":"#1F87FF","italic":false}'},CustomModelData:1000,blueprint:1b,stats:{type:0,item:5,ammo:0}} 1

@@ -1,0 +1,30 @@
+{
+	"credit": "Made with Blockbench",
+	"texture_size": [8, 8],
+	"textures": {
+		"2": "fw:other/knife_slash",
+		"particle": "fw:other/knife_slash"
+	},
+	"elements": [
+		{
+			"from": [5.46, 4.03, 6.47],
+			"to": [8.52, 4.03, 9.53],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3.43, 1.96, 4.43]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#missing"},
+				"east": {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#missing"},
+				"south": {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#missing"},
+				"west": {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#missing"},
+				"up": {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#2"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#2"}
+			}
+		}
+	],
+	"display": {
+		"head": {
+			"rotation": [0, 90, 0],
+			"translation": [2, -7.25, -9.75],
+			"scale": [1.55, 1.55, 1.55]
+		}
+	}
+}

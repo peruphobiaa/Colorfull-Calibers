@@ -1,0 +1,24 @@
+[
+  {
+    "function": "minecraft:set_lore",
+    "entity": "this",
+    "lore": [
+      [
+        {
+          "text": "Magazine",
+          "italic": false
+        },
+        [
+          {
+            "score": {
+              "name": "@s",
+              "objective": "fwg.magsize"
+            },
+            "italic": false
+          }
+        ]
+      ]
+    ],
+    "replace": true
+  }
+]

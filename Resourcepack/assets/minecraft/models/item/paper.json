@@ -1,0 +1,29 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "item/paper"
+    },
+    "overrides": [
+        {"predicate": {"custom_model_data": 1000},"model": "fw:blueprint/blank"},
+
+        {"predicate": {"custom_model_data": 1101},"model": "fw:blueprint/guns/01"},
+        {"predicate": {"custom_model_data": 1102},"model": "fw:blueprint/guns/02"},
+        {"predicate": {"custom_model_data": 1103},"model": "fw:blueprint/guns/03"},
+        {"predicate": {"custom_model_data": 1104},"model": "fw:blueprint/guns/04"},
+        {"predicate": {"custom_model_data": 1105},"model": "fw:blueprint/guns/05"},
+        {"predicate": {"custom_model_data": 1106},"model": "fw:blueprint/guns/06"},
+        {"predicate": {"custom_model_data": 1107},"model": "fw:blueprint/guns/07"},
+        {"predicate": {"custom_model_data": 1108},"model": "fw:blueprint/guns/08"},
+        {"predicate": {"custom_model_data": 1109},"model": "fw:blueprint/guns/09"},
+
+        {"predicate": {"custom_model_data": 1110},"model": "fw:blueprint/guns/10"},
+        {"predicate": {"custom_model_data": 1111},"model": "fw:blueprint/guns/11"},
+        {"predicate": {"custom_model_data": 1112},"model": "fw:blueprint/guns/12"},
+        {"predicate": {"custom_model_data": 1113},"model": "fw:blueprint/guns/13"},
+        {"predicate": {"custom_model_data": 1114},"model": "fw:blueprint/guns/14"},
+        {"predicate": {"custom_model_data": 1115},"model": "fw:blueprint/guns/15"},
+        {"predicate": {"custom_model_data": 1116},"model": "fw:blueprint/guns/16"},
+
+        {"predicate": {"custom_model_data": 1200},"model": "fw:blueprint/blank_folder"}
+    ]
+}

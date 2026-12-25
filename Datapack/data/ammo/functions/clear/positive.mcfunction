@@ -1,0 +1,1 @@
+$clear @s flint{calibre:$(cal)} $(no)

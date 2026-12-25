@@ -1,0 +1,7 @@
+#title @s actionbar [{"translate": "space.512"},"",{"score":{"name":"@s","objective":"fwg.magsize"}},{"text":"/ "},{"score":{"name":"@s","objective":"fwr.45ACP"}}]
+
+title @s[scores={fwg.magsize=10..}] actionbar [{"translate": "space.456"},{"text":"b","font":"fw:guns","color":"#f41743"},{"translate": "space.-106"},{"text":"6","font":"fw:guns_02","color":"#f41743"},"",{"translate": "space.8"},{"score":{"name":"@s","objective":"fwg.magsize"},"font":"fw:mag","color":"#f41743"},{"translate": "space.-22"},{"score":{"name":"@s","objective":"fwa.rounds"},"font":"fw:reserve","color":"#ba3824"}]
+
+title @s[scores={fwg.magsize=1..9}] actionbar [{"translate": "space.456"},{"text":"b","font":"fw:guns","color":"#f41743"},{"translate": "space.-106"},{"text":"6","font":"fw:guns_02","color":"#f41743"},"",{"translate": "space.8"},{"text":"0","font":"fw:mag","color":"#ba3824"},{"score":{"name":"@s","objective":"fwg.magsize"},"font":"fw:mag","color":"#f41743"},{"translate": "space.-22"},{"score":{"name":"@s","objective":"fwa.rounds"},"font":"fw:reserve","color":"#ba3824"}]
+
+title @s[scores={fwg.magsize=0}] actionbar [{"translate": "space.456"},{"text":"b","font":"fw:guns","color":"#f41743"},{"translate": "space.-106"},{"text":"6","font":"fw:guns_02","color":"#f41743"},"",{"translate": "space.8"},{"text":"00","font":"fw:mag","color":"#c5382b"},{"translate": "space.-22"},{"score":{"name":"@s","objective":"fwa.rounds"},"font":"fw:reserve","color":"#ba3824"}]

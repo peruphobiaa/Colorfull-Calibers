@@ -1,0 +1,2 @@
+execute if score @s fwg.firetype matches 3 run function raycast:bullets/blocks/holes/knife
+execute unless predicate weapons:firing/knife unless block ~ ~ ~ lava run function raycast:bullets/blocks/holes/norm

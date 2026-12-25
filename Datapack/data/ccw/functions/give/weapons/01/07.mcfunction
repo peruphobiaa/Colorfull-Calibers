@@ -1,0 +1,2 @@
+# M67 Grenade
+give @s minecraft:stick{display:{Name:'{"text":"Doctor\'s Repellant","color":"#BBE955","italic":false}'},HideFlags:2,AttributeModifiers:[{AttributeName:"generic.attack_speed",Name:"generic.attack_speed",Amount:-1000000,Operation:0,UUID:[I;-1417381899,1727811281,-1240735370,-600567007]}],CustomModelData:1000,weapon:1b,selected:0b,mag:1,m67:1b,stats:{ammo:[1,3,67], damage:[40,15,1], fire:[2,20,50,90], draw:[12], preview:[1000], id:7}} 3

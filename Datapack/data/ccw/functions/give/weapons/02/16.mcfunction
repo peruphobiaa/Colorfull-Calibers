@@ -1,0 +1,2 @@
+# Molotov
+give @s minecraft:stick{display:{Name:'{"text":"Disco Inferno","color":"#bc5600","italic":false}'},HideFlags:2,AttributeModifiers:[{AttributeName:"generic.attack_speed",Name:"generic.attack_speed",Amount:-1000000,Operation:0,UUID:[I;-1417381899,1727811281,-1240735370,-600567007]}],CustomModelData:2000,weapon:1b,selected:0b,mag:1,molotov:1b,stats:{ammo:[1,3,67], damage:[40,15,1], fire:[2,30,60,90], draw:[12], preview:[2000], id:16}} 3

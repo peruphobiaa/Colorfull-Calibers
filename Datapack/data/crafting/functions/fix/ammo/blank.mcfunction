@@ -1,0 +1,1 @@
+give @p paper{display:{Name:'{"text":"Light Ammo Blueprint (Empty)","color":"#1F87FF","italic":false}'},CustomModelData:1200,blueprint:1b,stats:{type:0,item:1,ammo:0}} 1

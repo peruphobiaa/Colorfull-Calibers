@@ -1,0 +1,1 @@
+give @p paper{display:{Name:'{"text":"Weapon Blueprint [SWITCH TO OFFHAND TO CYCLE]","color":"#1F87FF","italic":false}'},CustomModelData:1000,blueprint:1b,stats:{type:-1,item:0}} 1

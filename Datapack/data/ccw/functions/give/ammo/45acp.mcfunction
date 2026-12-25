@@ -1,0 +1,1 @@
+give @s flint{display:{Name:'{"text":".45 ACP","italic":false}'},CustomModelData:1101,calibre:45} 64

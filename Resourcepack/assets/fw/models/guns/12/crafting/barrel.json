@@ -1,0 +1,81 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"texture_size": [8, 8],
+	"textures": {
+		"1": "fw:guns/12/ump45",
+		"particle": "fw:guns/12/ump45"
+	},
+	"elements": [
+		{
+			"from": [7.97071, 6.6, 5.85],
+			"to": [8.37071, 7, 13.05],
+			"rotation": {"angle": 45, "axis": "z", "origin": [8.07071, 6.6, 4.45]},
+			"faces": {
+				"north": {"uv": [5.625, 0.625, 5.6875, 0.6875], "texture": "#1"},
+				"east": {"uv": [1.25, 0.5, 2.15625, 0.5625], "texture": "#1"},
+				"south": {"uv": [5.625, 0.875, 5.6875, 0.9375], "texture": "#1"},
+				"west": {"uv": [0.75, 1.25, 1.65625, 1.3125], "texture": "#1"},
+				"up": {"uv": [0.3125, 2.28125, 0.25, 1.375], "texture": "#1"},
+				"down": {"uv": [0.8125, 1.5, 0.75, 2.40625], "texture": "#1"}
+			}
+		},
+		{
+			"from": [7.95071, 6.58, 6.455],
+			"to": [8.39071, 7.02, 6.645],
+			"rotation": {"angle": 45, "axis": "z", "origin": [8.07071, 6.6, 4.45]},
+			"faces": {
+				"north": {"uv": [5.625, 1.875, 5.6875, 1.9375], "texture": "#1"},
+				"east": {"uv": [7, 6.75, 7.03125, 6.8125], "texture": "#1"},
+				"south": {"uv": [5.625, 2.5, 5.6875, 2.5625], "texture": "#1"},
+				"west": {"uv": [7, 7, 7.03125, 7.0625], "texture": "#1"},
+				"up": {"uv": [0.5625, 7.15625, 0.5, 7.125], "texture": "#1"},
+				"down": {"uv": [7.1875, 0.5, 7.125, 0.53125], "texture": "#1"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [90, 0, 0],
+			"translation": [0.25, 1.5, 2.25]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [90, 0, 0],
+			"translation": [0.25, 1.5, 2.25]
+		},
+		"firstperson_righthand": {
+			"rotation": [74.5, 0, 0],
+			"translation": [-2.5, 5.75, 5]
+		},
+		"firstperson_lefthand": {
+			"rotation": [74.5, 0, 0],
+			"translation": [-2.5, 5.75, 5]
+		},
+		"ground": {
+			"translation": [0, 4, 0]
+		},
+		"gui": {
+			"rotation": [26, -141, 1],
+			"translation": [1.5, 1, 0],
+			"scale": [2.07, 2.07, 2.07]
+		},
+		"head": {
+			"rotation": [-85.25, 0, 0],
+			"translation": [-7, -23.75, -0.5],
+			"scale": [0.51, 0.51, 0.51]
+		},
+		"fixed": {
+			"rotation": [91, 44, -86],
+			"translation": [0.5, 1.75, 1.25],
+			"scale": [1.42, 1.42, 1.42]
+		}
+	},
+	"groups": [
+		{
+			"name": "Barrel",
+			"origin": [8.07071, 6.6, -1.7],
+			"color": 0,
+			"children": [0, 1]
+		}
+	]
+}

@@ -1,0 +1,3 @@
+give @p flint{display:{Name:'{"text":"W-07 Body","color":"#1F87FF","italic":false}'},CustomModelData:10700,part:1b,stats:{id:7,part:1}} 1
+give @p flint{display:{Name:'{"text":"W-07 Fuze","color":"#1F87FF","italic":false}'},CustomModelData:10701,part:1b,stats:{id:7,part:2}} 1
+give @p flint{display:{Name:'{"text":"W-07 Pin","color":"#1F87FF","italic":false}'},CustomModelData:10702,part:1b,stats:{id:7,part:3}} 1

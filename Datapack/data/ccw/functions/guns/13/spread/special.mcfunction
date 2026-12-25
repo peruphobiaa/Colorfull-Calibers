@@ -1,0 +1,1 @@
+execute positioned ^ ^ ^ anchored eyes summon area_effect_cloud run function ccw:guns/13/spread/p_apply

@@ -1,0 +1,27 @@
+[
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Heavy Ammo Blueprint (7.62x51mm)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:4,item:1,ammo:76251}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{item:0}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Heavy Ammo Blueprint (7.62x51mm)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:4,item:1,ammo:76251}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{item:3}}}}"}}]
+  },
+
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Heavy Ammo Blueprint (12 Gauge)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:4,item:2,ammo:12}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{item:1}}}}"}}]
+  },
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{display:{Name:'{\"text\":\"Heavy Ammo Blueprint (50 BMG)\",\"color\":\"#1F87FF\",\"italic\":false}'},stats:{type:4,item:3,ammo:50}}",
+    "conditions": [{"condition": "minecraft:entity_properties","entity": "this",
+        "predicate": {"nbt": "{SelectedItem:{tag:{stats:{item:2}}}}"}}]
+  }
+]

@@ -1,0 +1,2 @@
+# UMP45
+give @s minecraft:golden_horse_armor{display:{Name:'{"text":"Bumblebee","color":"#ffd53d","italic":false}'},HideFlags:2,AttributeModifiers:[{AttributeName:"generic.attack_speed",Name:"generic.attack_speed",Amount:-1000000,Operation:0,UUID:[I;-1417381899,1727811281,-1240735370,-600567007]}],CustomModelData:5000,weapon:1b,selected:0b,mag:25,stats:{ammo:[25,225,45], damage:[5,3,1], fire:[1,2,2,12,0,255], draw:[12, 12], reload:[42, 52], reload_ads:[47, 59], ads:[7], preview:[5000], id:12}}

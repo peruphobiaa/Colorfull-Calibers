@@ -1,0 +1,11 @@
+{
+    "values": [
+        "minecraft:area_effect_cloud",
+        "minecraft:armor_stand",
+        "minecraft:trident",
+        "minecraft:marker",
+        "minecraft:item",
+        "minecraft:item_display",
+        "minecraft:experience_orb"
+    ]
+}

@@ -1,0 +1,1 @@
+tellraw @s ["",{"text":"Infinite Ammo Reserve","color":"gold"},{"text":" prevents weapons from using up ammo stored in your inventory."}]

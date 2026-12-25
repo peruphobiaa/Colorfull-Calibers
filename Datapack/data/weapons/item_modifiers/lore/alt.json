@@ -1,0 +1,11 @@
+[
+    {
+    "function": "minecraft:set_lore","lore": [{
+        "text": "Alt-mode: ",
+        "extra": [{"text": "GP-25 Grenade Launcher","color": "white","italic": false}],
+        "color": "dark_gray","italic": false}],
+    "replace": false,
+    "conditions": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fw.id": 2}}]
+    }
+]

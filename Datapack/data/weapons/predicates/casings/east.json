@@ -1,0 +1,10 @@
+[
+  {
+    "condition": "minecraft:any_of",
+    "terms": [{"condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.rotation": {"min": 201,"max": 300}}},{
+        "condition": "minecraft:entity_scores","entity": "this",
+        "scores": {"fwg.rotation": {"min": -160,"max": -61}}}
+    ]
+  }
+]

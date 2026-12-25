@@ -1,0 +1,5 @@
+[
+  {"function": "minecraft:set_nbt","tag": "{selected:0b}"},
+  {"function": "minecraft:copy_nbt","source": {"type": "minecraft:storage","source": "minecraft:preview"},
+    "ops": [{"source": "id","target": "CustomModelData","op": "replace"}]}
+]

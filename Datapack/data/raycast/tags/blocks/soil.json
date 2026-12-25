@@ -1,0 +1,14 @@
+{
+"values": [
+"#minecraft:sand",
+"#minecraft:valid_spawn",
+"#minecraft:bamboo_plantable_on",
+"#minecraft:banners",
+"#minecraft:leaves",
+"minecraft:warped_nylium",
+"minecraft:soul_sand",
+"minecraft:soul_soil",
+"minecraft:dirt",
+"minecraft:grass_block"
+]
+}

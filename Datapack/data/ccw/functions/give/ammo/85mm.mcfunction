@@ -1,0 +1,1 @@
+give @s flint{display:{Name:'{"text":"85mm PG-7 Rocket","italic":false}'},CustomModelData:1107,calibre:85} 64

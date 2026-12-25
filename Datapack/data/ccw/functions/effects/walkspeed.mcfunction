@@ -1,0 +1,16 @@
+execute if score @s fw.id matches 1 run attribute @s minecraft:generic.movement_speed base set 0.12
+execute if score @s fw.id matches 2 run attribute @s minecraft:generic.movement_speed base set 0.085
+execute if score @s fw.id matches 3 run attribute @s minecraft:generic.movement_speed base set 0.0975
+execute if score @s fw.id matches 4 run attribute @s minecraft:generic.movement_speed base set 0.075
+execute if score @s fw.id matches 5 run attribute @s minecraft:generic.movement_speed base set 0.082
+execute if score @s fw.id matches 6 run attribute @s minecraft:generic.movement_speed base set 0.098
+execute if score @s fw.id matches 7 run attribute @s minecraft:generic.movement_speed base set 0.0985
+execute if score @s fw.id matches 8 run attribute @s minecraft:generic.movement_speed base set 0.125
+execute if score @s fw.id matches 9 run attribute @s minecraft:generic.movement_speed base set 0.068
+execute if score @s fw.id matches 10 run attribute @s minecraft:generic.movement_speed base set 0.118
+execute if score @s fw.id matches 11 run attribute @s minecraft:generic.movement_speed base set 0.08
+execute if score @s fw.id matches 12 run attribute @s minecraft:generic.movement_speed base set 0.098
+execute if score @s fw.id matches 13 run attribute @s minecraft:generic.movement_speed base set 0.058
+execute if score @s fw.id matches 14 run attribute @s minecraft:generic.movement_speed base set 0.078
+execute if score @s fw.id matches 15 run attribute @s minecraft:generic.movement_speed base set 0.082
+execute if score @s fw.id matches 16 run attribute @s minecraft:generic.movement_speed base set 0.0985
